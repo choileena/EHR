@@ -29,8 +29,8 @@
 #'
 #' @name collapse-internal
 #' @aliases qrbind nowarnnum most pairDay
-#' mergeAdjacent borrowFreqDoseSeq borrowVal reOrder
-#' borrowWithinDoseSeq calcDailyDose daySeqDups rmDuplicates
+#' @aliases mergeAdjacent borrowFreqDoseSeq borrowVal reOrder
+#' @aliases borrowWithinDoseSeq calcDailyDose daySeqDups rmDuplicates
 #' @keywords internal
 NULL
 

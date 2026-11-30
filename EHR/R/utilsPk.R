@@ -1,34 +1,34 @@
 #' Internal functions for pk analysis
 #' 
-#' code{takeClosest}: take value at nearest time
+#' \code{takeClosest}: take value at nearest time
 #'
-#' code{takeClosestTime}: find nearest time
+#' \code{takeClosestTime}: find nearest time
 #'
-#' code{daysDiff}: number of days between two dates
+#' \code{daysDiff}: number of days between two dates
 #'
-#' code{minDiff}: difference (in minutes) of time vector
+#' \code{minDiff}: difference (in minutes) of time vector
 #'
-#' code{fixDates}: add leading zeroes to date
+#' \code{fixDates}: add leading zeroes to date
 #'
-#' code{joinFlowMar}: rbind two data sets
+#' \code{joinFlowMar}: rbind two data sets
 #'
-#' code{updateInterval_mod}: replace maxint with difference between surgery time
+#' \code{updateInterval_mod}: replace maxint with difference between surgery time
 #' and infusion time (if smaller than maxint)
 #'
-#' code{fix_serum_time}: create time variable
+#' \code{fix_serum_time}: create time variable
 #'
-#' code{merge_by_time}: impute in x by closest time in y
+#' \code{merge_by_time}: impute in x by closest time in y
 #'
-#' code{merge_inf_bolus}: combine infusion and bolus into one hourly dose file
+#' \code{merge_inf_bolus}: combine infusion and bolus into one hourly dose file
 #'
-#' code{addZeroDose}: add rows of zero dose, after a gap
+#' \code{addZeroDose}: add rows of zero dose, after a gap
 #'
-#' code{pkdata}
+#' \code{pkdata}
 #'
 #' @name pk-internal
 #' @aliases takeClosest takeClosestTime daysDiff minDiff fixDates joinFlowMar
-#' updateInterval_mod fix_serum_time merge_by_time merge_inf_bolus
-#' addZeroDose pkdata
+#' @aliases updateInterval_mod fix_serum_time merge_by_time merge_inf_bolus
+#' @aliases addZeroDose pkdata
 #' @keywords internal
 NULL
 

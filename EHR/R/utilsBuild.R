@@ -49,8 +49,8 @@
 #'
 #' @name build-internal
 #' @aliases tstrsplit2 convert entVal entStart entStop
-#' remainder getCombosIx getPaths getOpt getCosts findOptPath
-#' grp anchorByStrength combineGroups makeCombos findRareValues
+#' @aliases remainder getCombosIx getPaths getOpt getCosts findOptPath
+#' @aliases grp anchorByStrength combineGroups makeCombos findRareValues
 #' @keywords internal
 NULL
 

@@ -87,7 +87,7 @@ run_MedStrIII <- function(dose.path, dose.columns = list(), req.vals = list(), c
   # use 1-hour window for 'rate'
   window_size <- conflict.window
   if(!is.na(window_size)) {
-    timediff <- c(NA, as.numeric(difftime(dat[-1,'date.time'], dat[-nr,'date.time'], unit = 'min')))
+    timediff <- c(NA, as.numeric(difftime(dat[-1,'date.time'], dat[-nr,'date.time'], units = 'min')))
     persdiff <- !duplicated(dat[,'id'])
     timediff[persdiff] <- NA
     zz1 <- !is.na(timediff) & timediff < window_size

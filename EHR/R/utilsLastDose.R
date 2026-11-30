@@ -23,7 +23,7 @@
 #'
 #' @name lastdose-internal
 #' @aliases matchLastDose mergeLastDose checkTime checkDuration standardizeTime
-#' convertMilitary convertMornNight convertAMPM getDuration
+#' @aliases convertMilitary convertMornNight convertAMPM getDuration
 #' @keywords internal
 NULL
 

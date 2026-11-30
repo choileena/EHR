@@ -45,5 +45,11 @@ labs <- structure(list(
     a1c = c(5.93, 5.97, 5.98, 5.99, 6.04, 6.04, 6.05, 6.08, 6.16, 6.17)
   ), class = "data.frame", row.names = c(NA, -10L)
 )
-add_Labs(user, list(id = 'id', datetime = 'datetime'), labs, list(id = 'id', datetime = 'dt'), labPriorWindow = 30)
+add_Labs(
+    dat = user,
+    dat.columns = list(id = 'id', datetime = 'datetime'),
+    lab.list = labs,
+    lab.columns = list(id = 'id', datetime = 'dt'),
+    labPriorWindow = 30
+)
 }

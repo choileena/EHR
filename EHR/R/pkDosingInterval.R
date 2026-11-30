@@ -1,6 +1,6 @@
 #' PK oral functions
 #'
-#' code{build_lastdose}: build PK oral with lastdose information
+#' \code{build_lastdose}: build PK oral with lastdose information
 #'
 #' @keywords internal
 

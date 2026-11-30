@@ -13,7 +13,8 @@ run_Build_PK(
   dosePriorWindow = 7,
   postWindow = NA,
   date.format = "\%m/\%d/\%y \%H:\%M:\%S",
-  tz = ""
+  tz = "",
+  isStrict = FALSE
 )
 }
 \arguments{
@@ -47,6 +48,9 @@ default (NA) will use the date of the last drug level data.}
 \item{date.format}{output format for \sQuote{date} variable}
 
 \item{tz}{time zone for date-time variables}
+
+\item{isStrict}{logical; when TRUE dose amount totals are strictly summed rather than repeated
+hourly until stopped}
 }
 \value{
 PK data set

@@ -24,6 +24,8 @@
 #' default (NA) will use the date of the last drug level data.
 #' @param date.format output format for \sQuote{date} variable
 #' @param tz time zone for date-time variables
+#' @param isStrict logical; when TRUE dose amount totals are strictly summed rather than repeated
+#' hourly until stopped
 #'
 #' @return PK data set
 #'
@@ -33,7 +35,7 @@ run_Build_PK <- function(dose, dose.columns = list(),
     conc = NULL, conc.columns = list(),
     doseFreq = NULL,
     dosePriorWindow = 7, postWindow = NA,
-    date.format="%m/%d/%y %H:%M:%S", tz = ''
+    date.format="%m/%d/%y %H:%M:%S", tz = '', isStrict = FALSE
 ) {
   dose.req <- list(id = NA, datetime = NA, dose = NA, rate = NULL, II = NULL)
   hasConc <- !is.null(conc)

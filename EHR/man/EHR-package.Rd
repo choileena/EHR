@@ -50,10 +50,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Leena Choi \email{leena.choi@vanderbilt.edu} (\href{https://orcid.org/0000-0002-2544-7090}{ORCID})
+\strong{Maintainer}: Leena Choi \email{naturechoi@gmail.com} (\href{https://orcid.org/0000-0002-2544-7090}{ORCID})
 
 Authors:
 \itemize{
+  \item Leena Choi \email{naturechoi@gmail.com} (\href{https://orcid.org/0000-0002-2544-7090}{ORCID})
   \item Cole Beck \email{cole.beck@vumc.org} (\href{https://orcid.org/0000-0002-6849-6255}{ORCID})
   \item Hannah Weeks \email{hannah.l.weeks@vanderbilt.edu} (\href{https://orcid.org/0000-0002-0262-6790}{ORCID})
   \item Elizabeth McNeer \email{elizabeth.mcneer@vumc.org}

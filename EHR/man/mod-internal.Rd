@@ -16,32 +16,32 @@
 \alias{setDoseMar}
 \title{Internal functions for EHR modules}
 \description{
-code{dtMirror}: mirror date-time formats from old data set to new
+\code{dtMirror}: mirror date-time formats from old data set to new
 }
 \details{
-code{colflow_mod}: build a comparison of potentially duplicate flow data
+\code{colflow_mod}: build a comparison of potentially duplicate flow data
 
-code{findMedFlowRow_mod}: find row numbers for matching ID and time
+\code{findMedFlowRow_mod}: find row numbers for matching ID and time
 
-code{flowData_mod}: correct flow data
+\code{flowData_mod}: correct flow data
 
-code{concData_mod}: correct concentration data
+\code{concData_mod}: correct concentration data
 
-code{infusionData_mod}: combine flow and MAR data; standardize hourly rate,
+\code{infusionData_mod}: combine flow and MAR data; standardize hourly rate,
 which may or may not include weight
 
-code{resolveDoseDups_mod}: correct duplicated infusion and bolus doses
+\code{resolveDoseDups_mod}: correct duplicated infusion and bolus doses
 
-code{writeCheckData}
+\code{writeCheckData}
 
-code{processErx}: prepare e-prescription data
+\code{processErx}: prepare e-prescription data
 
-code{processErxAddl}: additional processing, checking for connected observations
+\code{processErxAddl}: additional processing, checking for connected observations
 
-code{validateColumns}: check columns are in place
+\code{validateColumns}: check columns are in place
 
-code{read}: generic read function
+\code{read}: generic read function
 
-code{setDoseMar}: set unit/rate/date columns
+\code{setDoseMar}: set unit/rate/date columns
 }
 \keyword{internal}
